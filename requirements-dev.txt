@@ -1,0 +1,4 @@
+# Development and packaging tools (not needed to run SwipeTune)
+pytest>=8              # test suite (python -m pytest)
+pyinstaller>=6.6       # builds the standalone SwipeTune.exe
+Pillow>=10             # only for tools/make_icon.py (regenerating the .ico)

@@ -1,0 +1,4 @@
+# Runtime dependencies
+PySide6>=6.7,<7        # Qt for Python: user interface, and Qt Multimedia (FFmpeg) for audio playback
+mutagen>=1.47          # Reads tags, durations and embedded artwork from every supported audio format
+Send2Trash>=1.8        # Moves files to the Windows Recycle Bin (recoverable deletion)
